@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Inductivo Coffee — Contact</title>
+  <meta name="description" content="Get in touch with Inductivo Coffee for inquiries, reservations, or catering." />
+  <link rel="canonical" href="https://YOUR_USERNAME.github.io/coffee-shop-site/contact.html" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1f1b16" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Inductivo Coffee — Contact" />
+  <meta property="og:description" content="Message us for inquiries, reservations, or catering." />
+  <meta property="og:url" content="https://YOUR_USERNAME.github.io/coffee-shop-site/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Inductivo Coffee — Contact" />
+  <meta name="twitter:description" content="Message us for inquiries, reservations, or catering." />
+  <meta name="twitter:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Inductivo<span>Coffee</span></a>
+      <nav aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">☰</button>
+        <ul id="primary-nav" class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container flow" id="main-content">
+    <header class="page-header">
+      <h1>Contact Us</h1>
+      <p class="muted">We usually respond within one business day.</p>
+    </header>
+
+    <section aria-labelledby="contact-form-title">
+      <h2 id="contact-form-title">Send a message</h2>
+
+      <form id="contact-form" class="form" novalidate>
+        <div class="form-row">
+          <label for="name">Name <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required minlength="2" />
+          <small class="help" id="name-help">Required — at least 2 characters</small>
+          <p class="error" id="name-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <small class="help" id="email-help">We'll never share your email.</small>
+          <p class="error" id="email-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Reservation, catering, feedback…" />
+          <p class="error" id="subject-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="+63 917 123 4567" pattern="^[+]?[\d\s()-]{7,}$" />
+          <small class="help">Digits, spaces, () and + allowed</small>
+          <p class="error" id="phone-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us how we can help" required minlength="10"></textarea>
+          <small class="help">At least 10 characters</small>
+          <p class="error" id="message-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Send</button>
+          <p class="muted">This is a demo form. Connect a backend or form service to handle submissions.</p>
+        </div>
+
+        <p id="form-success" class="success" role="status" aria-live="polite" hidden>
+          Thanks! Your message has been received.
+        </p>
+      </form>
+    </section>
+
+    <section class="flow" aria-labelledby="contact-info-title">
+      <h2 id="contact-info-title">Visit us</h2>
+      <address class="card">
+        <strong>Inductivo Coffee</strong><br />
+        123 Brew Street, Metro Manila, PH<br />
+        <a href="tel:+639171234567">+63 917 123 4567</a><br />
+        <a href="mailto:hello@inductivocoffee.test">hello@inductivocoffee.test</a><br />
+        <span class="muted">Open daily: 8:00 AM — 8:00 PM</span>
+      </address>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Inductivo Coffee. All rights reserved.</p>
+      <nav aria-label="Secondary">
+        <ul class="nav small">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

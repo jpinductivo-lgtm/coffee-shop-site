@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Inductivo Coffee — Home</title>
+  <meta name="description" content="Inductivo Coffee serves hand-crafted espresso, slow brew, and artisan pastries. Cozy space, friendly faces, everyday." />
+  <link rel="canonical" href="https://YOUR_USERNAME.github.io/coffee-shop-site/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1f1b16" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Inductivo Coffee — Home" />
+  <meta property="og:description" content="Hand-crafted espresso, slow brew, and artisan pastries. Come sip with us." />
+  <meta property="og:url" content="https://YOUR_USERNAME.github.io/coffee-shop-site/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Inductivo Coffee — Home" />
+  <meta name="twitter:description" content="Hand-crafted espresso, slow brew, and artisan pastries." />
+  <meta name="twitter:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Inductivo<span>Coffee</span></a>
+      <nav aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">☰</button>
+        <ul id="primary-nav" class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-inner">
+        <article>
+          <p class="muted" id="greeting">Welcome!</p>
+          <h1>Small batch. Big heart. Better coffee.</h1>
+          <p>From single-origin espresso to slow-brewed cold coffee, we craft each cup with care — and pair it with fresh bakes from our oven.</p>
+          <p><a class="btn" href="menu.html">Explore the menu</a></p>
+          <p class="muted" id="live-time" aria-live="polite"></p>
+        </article>
+        <!-- Decorative artwork block -->
+        <figure class="hero-art" aria-hidden="true"></figure>
+      </div>
+    </section>
+
+    <section class="features container" aria-labelledby="features-title">
+      <h2 id="features-title">House favorites</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Signature Espresso</h3>
+          <p>Rich, chocolatey base with a hint of caramel. Perfect straight or with milk.</p>
+        </article>
+        <article class="card">
+          <h3>Vanilla Oat Latte</h3>
+          <p>Creamy oat milk, house vanilla syrup, and a silky microfoam finish.</p>
+        </article>
+        <article class="card">
+          <h3>Cold Brew</h3>
+          <p>Slow-steeped for 18 hours for a smooth, low-acid cup. Great over ice.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container flow" aria-labelledby="story-title">
+      <h2 id="story-title">Our story</h2>
+      <p>We started as a tiny pop-up with a hand grinder and a dream. Today, we’re a neighborhood nook — the kind where baristas learn your name and your usual.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Inductivo Coffee. All rights reserved.</p>
+      <nav aria-label="Secondary">
+        <ul class="nav small">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
