@@ -1,0 +1,714 @@
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Node (future tooling)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Inductivo Coffee — Contact</title>
+  <meta name="description" content="Get in touch with Inductivo Coffee for inquiries, reservations, or catering." />
+  <link rel="canonical" href="https://YOUR_USERNAME.github.io/coffee-shop-site/contact.html" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1f1b16" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Inductivo Coffee — Contact" />
+  <meta property="og:description" content="Message us for inquiries, reservations, or catering." />
+  <meta property="og:url" content="https://YOUR_USERNAME.github.io/coffee-shop-site/contact.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Inductivo Coffee — Contact" />
+  <meta name="twitter:description" content="Message us for inquiries, reservations, or catering." />
+  <meta name="twitter:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Inductivo<span>Coffee</span></a>
+      <nav aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">☰</button>
+        <ul id="primary-nav" class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container flow" id="main-content">
+    <header class="page-header">
+      <h1>Contact Us</h1>
+      <p class="muted">We usually respond within one business day.</p>
+    </header>
+
+    <section aria-labelledby="contact-form-title">
+      <h2 id="contact-form-title">Send a message</h2>
+
+      <form id="contact-form" class="form" novalidate>
+        <div class="form-row">
+          <label for="name">Name <span aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required minlength="2" />
+          <small class="help" id="name-help">Required — at least 2 characters</small>
+          <p class="error" id="name-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          <small class="help" id="email-help">We'll never share your email.</small>
+          <p class="error" id="email-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <input id="subject" name="subject" type="text" placeholder="Reservation, catering, feedback…" />
+          <p class="error" id="subject-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="phone">Phone (optional)</label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="+63 917 123 4567" pattern="^[+]?[\d\s()-]{7,}$" />
+          <small class="help">Digits, spaces, () and + allowed</small>
+          <p class="error" id="phone-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us how we can help" required minlength="10"></textarea>
+          <small class="help">At least 10 characters</small>
+          <p class="error" id="message-error" role="alert" aria-live="assertive"></p>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Send</button>
+          <p class="muted">This is a demo form. Connect a backend or form service to handle submissions.</p>
+        </div>
+
+        <p id="form-success" class="success" role="status" aria-live="polite" hidden>
+          Thanks! Your message has been received.
+        </p>
+      </form>
+    </section>
+
+    <section class="flow" aria-labelledby="contact-info-title">
+      <h2 id="contact-info-title">Visit us</h2>
+      <address class="card">
+        <strong>Inductivo Coffee</strong><br />
+        123 Brew Street, Metro Manila, PH<br />
+        <a href="tel:+639171234567">+63 917 123 4567</a><br />
+        <a href="mailto:hello@inductivocoffee.test">hello@inductivocoffee.test</a><br />
+        <span class="muted">Open daily: 8:00 AM — 8:00 PM</span>
+      </address>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Inductivo Coffee. All rights reserved.</p>
+      <nav aria-label="Secondary">
+        <ul class="nav small">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Inductivo Coffee — Home</title>
+  <meta name="description" content="Inductivo Coffee serves hand-crafted espresso, slow brew, and artisan pastries. Cozy space, friendly faces, everyday." />
+  <link rel="canonical" href="https://YOUR_USERNAME.github.io/coffee-shop-site/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1f1b16" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Inductivo Coffee — Home" />
+  <meta property="og:description" content="Hand-crafted espresso, slow brew, and artisan pastries. Come sip with us." />
+  <meta property="og:url" content="https://YOUR_USERNAME.github.io/coffee-shop-site/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Inductivo Coffee — Home" />
+  <meta name="twitter:description" content="Hand-crafted espresso, slow brew, and artisan pastries." />
+  <meta name="twitter:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Inductivo<span>Coffee</span></a>
+      <nav aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">☰</button>
+        <ul id="primary-nav" class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-inner">
+        <article>
+          <p class="muted" id="greeting">Welcome!</p>
+          <h1>Small batch. Big heart. Better coffee.</h1>
+          <p>From single-origin espresso to slow-brewed cold coffee, we craft each cup with care — and pair it with fresh bakes from our oven.</p>
+          <p><a class="btn" href="menu.html">Explore the menu</a></p>
+          <p class="muted" id="live-time" aria-live="polite"></p>
+        </article>
+        <!-- Decorative artwork block -->
+        <figure class="hero-art" aria-hidden="true"></figure>
+      </div>
+    </section>
+
+    <section class="features container" aria-labelledby="features-title">
+      <h2 id="features-title">House favorites</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Signature Espresso</h3>
+          <p>Rich, chocolatey base with a hint of caramel. Perfect straight or with milk.</p>
+        </article>
+        <article class="card">
+          <h3>Vanilla Oat Latte</h3>
+          <p>Creamy oat milk, house vanilla syrup, and a silky microfoam finish.</p>
+        </article>
+        <article class="card">
+          <h3>Cold Brew</h3>
+          <p>Slow-steeped for 18 hours for a smooth, low-acid cup. Great over ice.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="container flow" aria-labelledby="story-title">
+      <h2 id="story-title">Our story</h2>
+      <p>We started as a tiny pop-up with a hand grinder and a dream. Today, we’re a neighborhood nook — the kind where baristas learn your name and your usual.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Inductivo Coffee. All rights reserved.</p>
+      <nav aria-label="Secondary">
+        <ul class="nav small">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Inductivo Coffee — Menu</title>
+  <meta name="description" content="View the Inductivo Coffee menu: espresso, lattes, non-coffee drinks, and fresh pastries." />
+  <link rel="canonical" href="https://YOUR_USERNAME.github.io/coffee-shop-site/menu.html" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1f1b16" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Inductivo Coffee — Menu" />
+  <meta property="og:description" content="Espresso, lattes, non-coffee, and pastries — brewed and baked daily." />
+  <meta property="og:url" content="https://YOUR_USERNAME.github.io/coffee-shop-site/menu.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Inductivo Coffee — Menu" />
+  <meta name="twitter:description" content="Espresso, lattes, non-coffee, and pastries — brewed and baked daily." />
+  <meta name="twitter:image" content="https://YOUR_USERNAME.github.io/coffee-shop-site/og-image.jpg" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body data-page="menu">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Inductivo<span>Coffee</span></a>
+      <nav aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">☰</button>
+        <ul id="primary-nav" class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container flow" id="main-content">
+    <header class="page-header">
+      <h1>Our Menu</h1>
+      <p class="muted">Brewed and baked every day.</p>
+    </header>
+
+    <section class="menu-section" aria-labelledby="espresso-title">
+      <h2 id="espresso-title">Espresso Bar</h2>
+      <ul class="menu-list">
+        <li>
+          <article>
+            <h3>Espresso</h3>
+            <p class="muted">Double shot, rich and syrupy.</p>
+          </article>
+          <span class="price">₱120</span>
+        </li>
+        <li>
+          <article>
+            <h3>Americano</h3>
+            <p class="muted">Espresso with hot water.</p>
+          </article>
+          <span class="price">₱130</span>
+        </li>
+        <li>
+          <article>
+            <h3>Cappuccino</h3>
+            <p class="muted">Espresso, steamed milk, thick foam.</p>
+          </article>
+          <span class="price">₱160</span>
+        </li>
+        <li>
+          <article>
+            <h3>Latte</h3>
+            <p class="muted">Espresso and silky steamed milk.</p>
+          </article>
+          <span class="price">₱170</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" aria-labelledby="noncoffee-title">
+      <h2 id="noncoffee-title">Non-Coffee</h2>
+      <ul class="menu-list">
+        <li>
+          <article>
+            <h3>Matcha Latte</h3>
+            <p class="muted">Premium matcha with milk.</p>
+          </article>
+          <span class="price">₱180</span>
+        </li>
+        <li>
+          <article>
+            <h3>Hot Chocolate</h3>
+            <p class="muted">Dark cocoa, lightly sweetened.</p>
+          </article>
+          <span class="price">₱160</span>
+        </li>
+        <li>
+          <article>
+            <h3>Chai Latte</h3>
+            <p class="muted">Spiced tea, steamed milk, honey.</p>
+          </article>
+          <span class="price">₱170</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="menu-section" aria-labelledby="pastries-title">
+      <h2 id="pastries-title">Pastries</h2>
+      <ul class="menu-list">
+        <li>
+          <article>
+            <h3>Chocolate Chip Cookie</h3>
+            <p class="muted">Crisp edges, chewy middle.</p>
+          </article>
+          <span class="price">₱85</span>
+        </li>
+        <li>
+          <article>
+            <h3>Butter Croissant</h3>
+            <p class="muted">Flaky, buttery layers.</p>
+          </article>
+          <span class="price">₱120</span>
+        </li>
+        <li>
+          <article>
+            <h3>Banana Bread</h3>
+            <p class="muted">House recipe, toasted on request.</p>
+          </article>
+          <span class="price">₱95</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="flow">
+      <p>All prices include VAT. Oat/Almond milk: add ₱20. Syrups (vanilla, caramel, hazelnut): add ₱15.</p>
+      <p><a class="btn" href="contact.html">Catering or bulk order? Contact us</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Inductivo Coffee. All rights reserved.</p>
+      <nav aria-label="Secondary">
+        <ul class="nav small">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
+
+# Inductivo Coffee — 3‑Page Website (HTML, CSS, JS)
+
+A simple, accessible, and responsive **coffee shop** site that demonstrates:
+
+- Semantic HTML: `header`, `nav`, `main`, `section`, `article`, `footer`, `address`
+- Design principles: **contrast, alignment, repetition, proximity**
+- JavaScript features:
+  - Mobile menu toggle
+  - Dynamic greeting + live clock
+  - Active nav by page
+  - Client-side **form validation** (Contact)
+- Basic SEO: titles, meta descriptions, canonical, social tags, `lang`, alt/figcaption (decorative in hero), skip link
+
+## Pages
+- `index.html` – Home (hero, favorites, story)
+- `menu.html` – Menu (espresso, non-coffee, pastries)
+- `contact.html` – Contact (form validation, address & hours)
+
+## Run Locally
+Open `index.html` in your browser.
+
+## Deploy (GitHub Pages)
+1. Create a repo (e.g., `coffee-shop-site`)
+2. Push your files to `main`
+3. In **Settings → Pages**: Source = `main` / **root**
+4. Your live link will be: `https://YOUR_USERNAME.github.io/coffee-shop-site/`
+
+> Update `<link rel="canonical">` and OG `url/image` values to your actual URL.
+
+## Git Workflow (example)
+```bash
+cd coffee-shop-site
+git init -b main
+git add .
+git commit -m "feat(site): initial coffee shop site (home, menu, contact)"
+
+git checkout -b feature/seo-a11y
+# make edits…
+git commit -am "feat(seo,a11y): add canonical links, meta descriptions, skip link"
+
+git checkout main
+git merge --ff-only feature/seo-a11y || git merge --no-ff feature/seo-a11y
+git branch -d feature/seo-a11y
+```
+
+## License
+For educational us
+User-agent: *
+Allow: /
+
+Sitemap: https://YOUR_USERNAM
+// Utility selectors
+const $ = (sel, scope = document) => scope.querySelector(sel);
+const $all = (sel, scope = document) => Array.from(scope.querySelectorAll(sel));
+
+/* ========= 1) Dynamic content: year, greeting, and live time ========= */
+(function dynamicContent(){
+  const yearEl = $('#year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  const greetingEl = $('#greeting');
+  const timeEl = $('#live-time');
+
+  function getGreeting(date = new Date()){
+    const h = date.getHours();
+    if (h < 12) return 'Good morning';
+    if (h < 18) return 'Good afternoon';
+    return 'Good evening';
+  }
+  function renderTime(){
+    const now = new Date();
+    if (greetingEl) greetingEl.textContent = `${getGreeting(now)} ☕`;
+    if (timeEl) timeEl.textContent = `Local time: ${now.toLocaleString()}`;
+  }
+  renderTime();
+  if (timeEl || greetingEl) setInterval(renderTime, 1000);
+})();
+
+/* ========= 2) Interactive mobile menu toggle ========= */
+(function mobileMenu(){
+  const btn = $('.nav-toggle');
+  const nav = $('#primary-nav');
+  if (!btn || !nav) return;
+
+  btn.addEventListener('click', () => {
+    const expanded = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    nav.classList.toggle('open');
+  });
+
+  $all('a', nav).forEach(a => {
+    a.addEventListener('click', () => {
+      nav.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+
+/* ========= 3) Active nav state per page ========= */
+(function activeNav(){
+  const page = document.body.getAttribute('data-page');
+  if (!page) return;
+  const map = { home: 'index.html', menu: 'menu.html', contact: 'contact.html' };
+  const href = map[page];
+  $all('nav .nav a').forEach(a => { if (a.getAttribute('href') === href) a.classList.add('active'); });
+})();
+
+/* ========= 4) Contact form validation ========= */
+(function contactFormValidation(){
+  const form = $('#contact-form');
+  if (!form) return;
+
+  const fields = {
+    name:   { el: $('#name'),    error: $('#name-error'),    rules: [ v => v.trim().length >= 2 || 'Please enter at least 2 characters.' ] },
+    email:  { el: $('#email'),   error: $('#email-error'),   rules: [ v => v.trim().length > 0 || 'Email is required.', v => /\S+@\S+\.\S+/.test(v) || 'Please enter a valid email.' ] },
+    subject:{ el: $('#subject'), error: $('#subject-error'), rules: [] },
+    phone:  { el: $('#phone'),   error: $('#phone-error'),   rules: [ v => v.trim() === '' || /^[+]?[\d\s()-]{7,}$/.test(v) || 'Invalid phone format.' ] },
+    message:{ el: $('#message'), error: $('#message-error'), rules: [ v => v.trim().length >= 10 || 'Message must be at least 10 characters.' ] },
+  };
+
+  function validateField(key){
+    const { el, error, rules } = fields[key];
+    const val = el.value || '';
+    let firstErr = '';
+    for (const rule of rules){
+      const ok = rule(val);
+      if (ok !== true){ firstErr = ok; break; }
+    }
+    if (firstErr){
+      el.setAttribute('aria-invalid', 'true');
+      if (error) error.textContent = firstErr;
+      el.classList.add('invalid');
+      return false;
+    } else {
+      el.removeAttribute('aria-invalid');
+      if (error) error.textContent = '';
+      el.classList.remove('invalid');
+      return true;
+    }
+  }
+
+  Object.keys(fields).forEach(key => { const { el } = fields[key]; ['input','blur'].forEach(evt => el.addEventListener(evt, () => validateField(key))); });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const valid = Object.keys(fields).map(validateField).every(Boolean);
+    const successEl = $('#form-success');
+    if (valid){
+      if (successEl){ successEl.hidden = false; successEl.textContent = 'Thanks! Your message has been received.'; }
+      form.reset();
+      successEl?.focus?.();
+    } else {
+      const firstInvalid = form.querySelector('[aria-invalid="true"]');
+      firstInvalid?.focus();
+      if (successEl) successEl.hidden = true;
+    }
+  });
+/* ===== CSS Reset (modern minimal) ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html:focus-within { scroll-behavior: smooth; }
+body, h1, h2, h3, h4, p, figure, blockquote, dl, dd { margin: 0; }
+ul[role='list'], ol[role='list'] { list-style: none; padding: 0; }
+body { min-height: 100vh; line-height: 1.6; }
+img, picture { max-width: 100%; display: block; }
+input, button, textarea, select { font: inherit; }
+
+:root{
+  --bg: #1f1b16;           /* coffee dark */
+  --surface: #2a241e;      
+  --muted-surface:#241f19;
+  --text: #f3f4f6;         /* light */
+  --muted: #d1d5db;        /* gray-300 */
+  --brand: #d97706;        /* amber-600 */
+  --brand-600:#b45309;     /* deeper amber */
+  --accent: #7c3e0a;       /* roast */
+  --card: #2f2a24;         
+  --border: #3f3a33;       
+  --danger:#ef4444;
+  --success:#22c55e;
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+@media (prefers-color-scheme: light){
+  :root{
+    --bg: #fffaf5;         /* cream */
+    --surface: #fff3e7;    
+    --muted-surface:#fde8d8;
+    --text: #1f2937;       /* slate-800 */
+    --muted: #4b5563;      /* slate-600 */
+    --brand:#b45309;       
+    --brand-600:#92400e;   
+    --accent:#7c2d12;      
+    --card:#ffffff;        
+    --border:#f1e8de;      
+    --danger:#b91c1c;
+    --success:#16a34a;
+    --shadow: 0 6px 18px rgba(0,0,0,.08);
+  }
+}
+
+/* ===== Base ===== */
+body{
+  background: radial-gradient(1200px 800px at 20% -10%, var(--muted-surface), transparent 60%), var(--bg);
+  color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+.container{ width:min(1100px, 92%); margin-inline:auto; }
+.flow > * + *{ margin-top: 1rem; }
+
+a{ color: var(--brand); text-decoration: none; }
+a:hover{ text-decoration: underline; filter: brightness(1.05); }
+
+.btn{
+  display:inline-block; background: var(--brand); color: white;
+  padding:.7rem 1rem; border-radius:.6rem; box-shadow: var(--shadow);
+  border: 1px solid transparent; transition: transform .05s ease, background .2s ease;
+}
+.btn:hover{ background: var(--brand-600); text-decoration:none; transform: translateY(-1px); }
+
+.muted{ color: var(--muted); }
+
+/* Headings */
+h1 { font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.2; }
+h2 { font-size: clamp(1.4rem, 2.6vw, 2rem); }
+h3 { font-size: clamp(1.15rem, 2vw, 1.35rem); }
+p, li { font-size: 1rem; }
+small { font-size: .875rem; color: var(--muted); }
+
+/* Skip link */
+.skip-link{ position:absolute; left:-9999px; top:auto; width:1px; height:1px; overflow:hidden; }
+.skip-link:focus{ position:static; width:auto; height:auto; padding:.4rem .6rem; background:var(--card); border:1px solid var(--border); border-radius:.4rem; }
+
+/* Focus visibility */
+:focus-visible { outline: 3px solid color-mix(in oklab, var(--brand) 60%, white 0%); outline-offset: 2px; }
+
+/* ===== Header / Nav ===== */
+.site-header{ position: sticky; top:0; z-index: 50; backdrop-filter: blur(6px); background: color-mix(in oklab, var(--bg) 75%, transparent); border-bottom: 1px solid var(--border); }
+.header-inner{ display:flex; align-items:center; justify-content: space-between; padding: .9rem 0; }
+.brand{ font-weight:800; font-size:1.3rem; letter-spacing:.3px; color: var(--text); }
+.brand span{ color: var(--brand); }
+
+.nav{ display:flex; gap: 1rem; align-items:center; }
+.nav a{ padding:.5rem .8rem; border-radius:.5rem; color: var(--text); }
+.nav a:hover{ background: color-mix(in oklab, var(--brand) 12%, transparent); }
+.nav a.active{ background: color-mix(in oklab, var(--brand) 25%, transparent); color:white; }
+
+.nav.small a{ padding:.2rem .5rem; font-size:.92rem; }
+
+.nav-toggle{ display:none; background:none; color:var(--text); border:1px solid var(--border); padding:.4rem .6rem; border-radius:.4rem; }
+
+/* ===== Hero ===== */
+.hero{ padding: clamp(2rem, 6vw, 5rem) 0; }
+.hero-inner{ display:grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center; }
+.hero p{ margin-top: .6rem; max-width: 55ch; }
+
+/* Decorative coffee-ish abstract */
+.hero-art{ min-height: 220px; border-radius: 1rem; border:1px solid var(--border);
+  background:
+    radial-gradient(120px 120px at 70% 30%, color-mix(in oklab, var(--brand) 45%, transparent), transparent),
+    radial-gradient(160px 160px at 30% 70%, color-mix(in oklab, var(--accent) 35%, transparent), transparent),
+    linear-gradient(135deg, color-mix(in oklab, var(--card) 80%, transparent), transparent 60%);
+  box-shadow: var(--shadow);
+}
+
+/* ===== Cards / Grid ===== */
+.grid-3{ display:grid; gap: 1.25rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card{ background: var(--card); border: 1px solid var(--border); border-radius: 1rem; padding: 1rem; box-shadow: 0 10px 24px rgba(0,0,0,.25); }
+.card h3{ margin-bottom:.3rem; }
+
+/* ===== Menu ===== */
+.menu-section{ margin-top: 1.5rem; }
+.menu-list{ display:grid; gap: .6rem; }
+.menu-list li{ display:flex; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: .8rem; border:1px solid var(--border); border-radius:.7rem; background: var(--surface); }
+.menu-list h3{ margin: 0; }
+.price{ color: var(--text); font-weight: 700; }
+
+/* ===== Page header ===== */
+.page-header{ margin-top: 2rem; margin-bottom: 1rem; }
+
+/* ===== Form ===== */
+.form{ max-width: 720px; }
+.form-row{ display:flex; flex-direction: column; gap:.4rem; margin-bottom: 1.1rem; }
+.form-row input, .form-row textarea{ background: var(--surface); color: var(--text); border:1px solid var(--border); padding:.7rem .8rem; border-radius:.5rem; }
+.form-row input:focus, .form-row textarea:focus{ outline: 2px solid color-mix(in oklab, var(--brand) 40%, transparent); outline-offset: 2px; }
+.error{ color: var(--danger); min-height: 1.2em; margin-top: .2rem; }
+.success{ color: var(--success); font-weight: 600; }
+.form-actions{ display:flex; align-items:center; gap: .8rem; margin-top: 1rem; }
+
+/* ===== Footer ===== */
+.site-footer{ margin-top: 3rem; border-top:1px solid var(--border); background: color-mix(in oklab, var(--bg) 85%, transparent); }
+.footer-inner{ display:flex; align-items:center; justify-content: space-between; padding: 1rem 0; flex-wrap: wrap; gap: .5rem; }
+
+/* ===== Responsive ===== */
+@media (max-width: 860px){ .hero-inner{ grid-template-columns: 1fr; } .grid-3{ grid-template-columns: 1fr; } }
+@media (max-width: 720px){ .nav-toggle{ display:inline-block; } .nav{ display:none; } .nav.open{ display:flex; flex-direction: column; position:absolute; right:1rem; top:60px; background: var(--card); border:1px solid var(--border); padding:.6rem; border-radius:.7rem; } }
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://YOUR_USERNAME.github.io/coffee-shop-site/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://YOUR_USERNAME.github.io/coffee-shop-site/menu.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://YOUR_USERNAME.github.io/coffee-shop-site/contact.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
+
+})();
+E.github.io/coffee-shop-site/sitemap.xml
+e.
